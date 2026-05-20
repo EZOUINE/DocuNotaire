@@ -1,0 +1,12 @@
+package ma.wafa.docunotaire.enums;
+
+public enum MotifRejet {
+    DOCUMENT_ILLISIBLE,
+    DOCUMENT_INCOMPLET,
+    DOCUMENT_NON_CONFORME,
+    SIGNATURE_NON_CONFORME,
+    CACHET_NON_CONFORME,
+    DATE_DOCUMENT_EXPIREE,
+    TF_INCORRECT,
+    AUTRE
+}
